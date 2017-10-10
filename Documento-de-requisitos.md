@@ -58,3 +58,12 @@ O sistema irá trabalhar as demais questões relacionadas a essas interações, 
 | Identificador | Descrição |  
 |:-------------:|:---------:|
 |RI01|O sistema não deve manter ou disponibilizar material para estudo de qualquer área do conhecimento.|
+
+## Prioridade dos requisitos
+1. RF01
+2. RF02
+3. RF05
+4. RF03
+5. RF04
+6. RF06
+7. RF07
