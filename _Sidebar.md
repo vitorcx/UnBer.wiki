@@ -1,2 +1,2 @@
 - [Cronograma](#Cronograma)
-- [Documento de Requisitos](#Documento-de-requisitos)
+- [Documento de Requisitos](https://github.com/vitorcx/UnBer/wiki/Documento-de-requisitos)
